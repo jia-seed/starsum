@@ -14,6 +14,7 @@ declare module "next-auth" {
 export const { handlers, auth, signIn, signOut } = NextAuth({
   providers: [
     GitHub({
+      issuer: "https://github.com/login/oauth",
       authorization: {
         params: {
           scope: "repo workflow read:user",
